@@ -25,15 +25,6 @@ The frontend is rendered through a dedicated page template (`page-featured-cases
 ## Evaluator Quick Setup Guide
 Since the custom fields are registered in code, setup is minimal:
 
-1. Put the theme in `wp-content/themes/`
-2. Activate the theme
-3. Make sure ACF Pro is active
-4. Go to **Featured Cases**
-5. Add 3 dummy case posts
-6. Create a page called **Featured Cases**
-7. Assign the template **Featured Cases Page**
-8. Done
-
 ## Setup Instructions
 1. Copy the theme folder into `wp-content/themes/`
 2. Activate the theme in WordPress admin
